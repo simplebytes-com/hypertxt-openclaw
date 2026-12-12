@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hypertxt",
+  "version": "1.0.2",
+  "description": "Your projects and article templates, articles, and Search Console performance for connected properties.",
+  "author": {
+    "name": "Simple Bytes",
+    "email": "support@hypertxt.ai"
+  },
+  "homepage": "https://www.hypertxt.ai/guides/mcp/",
+  "license": "MIT-0"
+}

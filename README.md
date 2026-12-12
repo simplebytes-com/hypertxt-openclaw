@@ -12,3 +12,12 @@ Local prerequisites: uvx, Python 3.11+, HYPERTXT_API_KEY in the client environme
 ```
 
 [Skill and approval rules](SKILL.md) · [Claude Desktop release](https://github.com/simplebytes-com/hypertxt-openclaw/releases/latest)
+
+## Hosted read-only beta
+
+```
+codex plugin marketplace add simplebytes-com/hypertxt-openclaw
+codex plugin add hypertxt@simplebytes-hypertxt
+```
+
+[OAuth setup](https://www.hypertxt.ai/guides/chatgpt/) · [Perplexity Computer](https://www.hypertxt.ai/guides/perplexity-computer/)

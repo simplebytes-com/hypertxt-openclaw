@@ -1,0 +1,17 @@
+{
+  "name": "simplebytes-hypertxt",
+  "plugins": [
+    {
+      "name": "hypertxt",
+      "source": {
+        "source": "local",
+        "path": "./remote"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
