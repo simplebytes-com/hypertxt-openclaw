@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — 2026-12-12
+
+- Identify the publisher GitHub organization and MIT-0 license in the Desktop bundle.
+
 ## 1.0.1 — 2026-12-12
 
 - Package the Hypertxt skill and local server for Claude Code, Cursor and Codex. Add a Claude Desktop MCP bundle with a sensitive API key field.
