@@ -1,0 +1,38 @@
+{
+  "manifest_version": "0.4",
+  "name": "hypertxt",
+  "display_name": "Hypertxt",
+  "version": "1.0.1",
+  "description": "Search Console research, article generation, review and publishing for AI agents.",
+  "author": {
+    "name": "Simple Bytes",
+    "email": "support@hypertxt.ai"
+  },
+  "homepage": "https://www.hypertxt.ai/guides/mcp/",
+  "icon": "icon.png",
+  "server": {
+    "type": "uv",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "${__dirname}",
+        "${__dirname}/server.py"
+      ],
+      "env": {
+        "HYPERTXT_API_KEY": "${user_config.api_key}"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Hypertxt API key",
+      "description": "Create a key in Hypertxt \u2192 Account \u2192 Automation.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

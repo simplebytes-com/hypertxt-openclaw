@@ -1,0 +1,15 @@
+{
+  "name": "simplebytes-hypertxt",
+  "owner": {
+    "name": "Simple Bytes",
+    "email": "support@hypertxt.ai"
+  },
+  "plugins": [
+    {
+      "name": "hypertxt",
+      "source": "./",
+      "description": "Search Console research, article generation, review and publishing for AI agents."
+    }
+  ],
+  "description": "Search Console research, article generation, review and publishing for AI agents."
+}
